@@ -45,7 +45,7 @@ public abstract class EventMonitor {
 	static public final String DATE_FMT = "yyyyMMdd";
 	// Upstream feeds (ESPN) reject Java's default "Java/x.y.z" User-Agent with HTTP 403, so every
 	// outbound request must identify itself explicitly.
-	static public final String USER_AGENT = "livepvrdata-svc/2.1.1 (SageTV Live PVR Data Server; +https://github.com/OpenSageTV)";
+	static public final String USER_AGENT = "livepvrdata-svc/2.1.2 (SageTV Live PVR Data Server; +https://github.com/OpenSageTV)";
 	static public final int FEED_TIMEOUT_MS = 15000;
 	// Parameters for Groovy's URL.getText(Map): bounded timeouts so a stalled feed cannot hang a monitor thread.
 	static public final Map<String, Object> FEED_PARAMS;

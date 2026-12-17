@@ -34,6 +34,9 @@ Provides Sports Event monitoring for use by the SRE plugin
                <Overwrite>true</Overwrite>
        </Package>
            <ReleaseNotes><![CDATA[
+2.1.2
+* Recognise current NCAA tournament titles ("<year> NCAA Men's/Women's Basketball Tournament")
+* Add 15s connect/read timeouts to feed requests
 2.1.1
 * Send an explicit User-Agent on feed requests; ESPN now rejects Java's default User-Agent (HTTP 403), which broke all monitors
 2.1.0
