@@ -9,7 +9,7 @@ Provides Sports Event monitoring for use by the SRE plugin
        <ModificationDate>@last-modified@</ModificationDate>
        <Version>@version@</Version>
        <ResourcePath>plugins/livepvrdata-server</ResourcePath>
-       <Webpage>https://github.com/livepvrdata-oss/livepvrdata-svc</Webpage>
+       <Webpage>https://github.com/OpenSageTV/livepvrdata-svc</Webpage>
        <Dependency>
                <JVM/>
                <MinVersion>1.8</MinVersion>
@@ -34,6 +34,8 @@ Provides Sports Event monitoring for use by the SRE plugin
                <Overwrite>true</Overwrite>
        </Package>
            <ReleaseNotes><![CDATA[
+2.1.1
+* Send an explicit User-Agent on feed requests; ESPN now rejects Java's default User-Agent (HTTP 403), which broke all monitors
 2.1.0
 * Move to different MLB monitor
 * Update team maps
